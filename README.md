@@ -1,4 +1,4 @@
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=30&pause=1000&width=435&lines=Hi+there+%F0%9F%91%8B+Jawahar+Here)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=30&duration=3000&pause=1500&width=435&lines=Hi+there+%F0%9F%91%8B+Jawahar+here)](https://git.io/typing-svg)
 
 <h3>AI Engineer · RAG Engineer · LLM Builder · Data Scientist</h3>
 <p>Bengaluru, India · Open to work Worldwide & Remote</p>
