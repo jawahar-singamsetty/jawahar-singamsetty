@@ -1,67 +1,113 @@
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&width=435&lines=Hey+there+%F0%9F%91%8B+I'm+Jawahar+S+R+%3C%2F%3E)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&pause=1000&width=435&lines=Hi+there+%F0%9F%91%8B+Jawahar+here)](https://git.io/typing-svg)
+
+<h3>AI Engineer · RAG Engineer · LLM Builder · Data Scientist</h3>
+<p>Bengaluru, India · Open to work Worldwide & Remote</p>
+
+  [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jawaharsr)
+  [![Portfolio](https://img.shields.io/badge/AI_Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://your-portfolio-url.vercel.app)
+  [![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/jawaharsr)
+  [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:srjawahar1999@gmail.com)
 
 
-<a href="https://github.com/yuvraj0412s">
-  <img align="right" width="380" src="https://raw.githubusercontent.com/ahmad-dev-ops/images/main/github-developer-image.gif" alt="Coding GIF">
-</a>
+---
 
-### AI Engineer • RAG Systems • Intelligent Infrastructure
+### About Me 💡
 
 I build AI-powered systems that transform documents, images, and web data into actionable intelligence. My work focuses on RAG architectures, agentic workflows, and multimodal data processing. With a background in Data Science (MCA) and analytics, I enjoy turning complex data into reliable AI-driven insights.
 
----
+My data analytics background isn't baggage — it's what makes my AI architecture decisions grounded in reality, not just tutorials. I build fast, think in systems, and love solving problems that actually matter.
 
-### ✨ My AI Portfolio & Live Stats
-
-> ### 🚀 Explore my full portfolio and projects at: [Jawahar.bio](<my portoflio link here>)
-
-<p align="center">
-  <!-- IMPORTANT: Replace the placeholder usernames with your own -->
-  <a href="https://www.linkedin.com/in/jawaharsr">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-  </a>&nbsp;&nbsp;
-  <a href="https://twitter.com/YOUR_USERNAME">
-    <img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter">
-  </a>&nbsp;&nbsp;
-  <a href="https://dev.to/YOUR_USERNAME">
-    <img src="https://img.shields.io/badge/dev.to-0A0A0A?style=for-the-badge&logo=dev.to&logoColor=white" alt="Dev.to">
-  </a>
-</p>
+- 🔭 Currently built: **Retrivis.AI** — a multimodal Agentic RAG platform
+- 🌱 Deep in: LangGraph, RAGAS evaluation, and production LLM observability
+- 🎯 Open to: AI Engineer, RAG Engineer, LLM Engineer, ML Engineer roles
+- ⚡ Fun fact: I debugged a LangGraph state management bug for 20 hours straight. Worth it.
 
 ---
 
-### 📌 Pinned Project: Retrivis.AI- Answers in from documents
+### My Flagship Project 🚀
 
-My flagship project is a production-deployed multimodal RAG platform that extracts precise answers from PDFs, images, and live web URLs. The retrieval engine combines Hybrid Search + Reciprocal Rank Fusion for statistically superior results, governed by a LangGraph Supervisor that dynamically routes between document context and live web search — benchmarked at 0.95 Faithfulness via RAGAS.
+**[Retrivis.AI](https://retrivis-ai-client.vercel.app)** — My flagship project is a production-deployed multimodal RAG platform that extracts precise answers from PDFs, images, and live web URLs. The retrieval engine combines **Hybrid Search + Reciprocal Rank Fusion** for statistically superior results, governed by a **LangGraph Supervisor** that dynamically routes between document context and live web search — benchmarked at **0.95 Faithfulness** via RAGAS.
 
-> **[View the Project Backend Repository]([https://github.com/jawahar-singamsetty/retrivis.ai-server.git](https://github.com/jawahar-singamsetty/retrivis.ai-server.git))** 👈
-> **[View the Project Frontend Repository]([https://github.com/jawahar-singamsetty/retrivis.ai-client.git](https://github.com/jawahar-singamsetty/retrivis.ai-client.git))** 👈 
-
----
-
-### 🛠️ My Tech Stack
-
-<p>
-  <a href="https://www.python.org" target="_blank"> <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"></a>
-  <a href="https://www.djangoproject.com/" target="_blank"> <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django"></a>
-  <a href="https://pandas.pydata.org/" target="_blank"> <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"></a>
-  <a href="https://numpy.org/" target="_blank"> <img src="https://img.shields.io/badge/Numpy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="Numpy"></a>
-  <a href="https://cython.org/" target="_blank"> <img src="https://img.shields.io/badge/Cython-F2991F?style=for-the-badge" alt="Cython"></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"></a>
-</p>
+| Metric | Score |
+|---|---|
+| Faithfulness | 0.95 |
+| Context Precision | 0.88 |
+| Context Recall | 0.82 |
+| Answer Relevancy | 0.81 |
 
 ---
 
-### certificates
+### Tech Stack 🛠️
+
+**AI & LLM Systems**
+`LangChain` `LangGraph` `GPT-4o` `Mistral` `RAG Pipelines` `Agentic AI` `Prompt Engineering` `Fine-tuning`
+
+**Retrieval & Vector Search**
+`Supabase (pgvector)` `FAISS` `Hybrid Search` `RRF Re-ranking` `Unstructured.io` `Semantic Chunking`
+
+**Backend & Distributed Systems**
+`Python` `FastAPI` `Redis` `Celery` `Docker` `AWS (ECS/S3)` `PostgreSQL`
+
+**Evaluation & Observability**
+`RAGAS` `LangSmith` `Tesseract OCR` `Poppler` `ScrapingBee` `Tavily`
+
+**Data Analytics**
+`SQL` `Pandas` `Tableau` `Predictive Analytics` `Statistical Analysis`
 
 ---
 
-### 📫 Connect With Me
+### My AI Portfolio & Live Stats 📊
 
-Let's talk about tech, projects, or exciting opportunities!
+> 💬 **[Chat with my AI Portfolio](https://your-portfolio-url.vercel.app)** — Ask it anything about my experience, projects, or skills. It's powered by Mistral AI and knows everything about me.
 
-<p align="left">
-  <a href="https://yuvraj.bio" target="blank"><img align="center" src="https://img.shields.io/badge/Portfolio-yuvraj.bio-0077B5?style=for-the-badge&logo=Launchpad&logoColor=white" alt="Yuvraj Portfolio"/></a>
-  <a href="https://www.linkedin.com/in/yuvraj-singh-77601827a" target="blank"><img align="center" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="Yuvraj Singh LinkedIn"/></a>
-  <a href="mailto:yuvraj0412s@gmail.com" target="blank"><img align="center" src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Yuvraj Singh Email"/></a>
-</p>
+<div align="center">
+
+  <img src="https://github-readme-stats.vercel.app/api?username=jawahar-singamsetty&show_icons=true&theme=dark&hide_border=true&count_private=true" alt="GitHub Stats" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jawahar-singamsetty&layout=compact&theme=dark&hide_border=true" alt="Top Languages" height="165"/>
+
+</div>
+
+<div align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=jawahar-singamsetty&theme=dark&hide_border=true" alt="GitHub Streak"/>
+</div>
+
+---
+
+### Work Experience 💼
+
+**Data Analyst — Predictive Analytics & Automation**
+SIF Tech Ltd · Dec 2022 – Dec 2025
+- Built Python/Pandas and SQL pipelines reducing manual effort by ~40%
+- Built Tableau KPI dashboards for leadership monitoring workforce and compliance trends
+- Processed high-volume government datasets with automated quality checks
+
+**Software Support Executive — Data Systems & Monitoring**
+SIF Tech Ltd · Oct 2021 – Nov 2022
+- Transformed unstructured application logs into structured datasets using SQL
+- Built KPI dashboards tracking resolution velocity and real-time service health
+
+---
+
+### Certifications 📚
+
+- 🏅 Google Data Analytics Professional Certificate — 2020
+
+---
+
+### Let's Connect 🔗
+
+I'm immediately available and actively looking for AI Engineer / RAG Engineer roles in Bengaluru or remote worldwide.
+
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jawaharsr)
+&nbsp;
+[![Email](https://img.shields.io/badge/Email_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:srjawahar1999@gmail.com)
+&nbsp;
+[![Portfolio](https://img.shields.io/badge/Chat_With_My_AI-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://your-portfolio-url.vercel.app)
+
+</div>
+
+---
+
+`#AIEngineer` `#RAGEngineer` `#LLMEngineer` `#LangChain` `#LangGraph` `#Python` `#FastAPI` `#Supabase` `#RAGAS` `#OpenToWork`
