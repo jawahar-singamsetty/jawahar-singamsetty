@@ -4,7 +4,7 @@
 <p>Bengaluru, India · Open to work Worldwide & Remote</p>
 
   [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jawaharsr)
-  [![Portfolio](https://img.shields.io/badge/AI_Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://your-portfolio-url.vercel.app)
+  [![Portfolio](https://img.shields.io/badge/AI_Portfolio_·_jawahar.dev-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://www.jawahar.dev/)
   [![Retrivis.AI](https://img.shields.io/badge/Retrivis.AI-Live-00C896?style=for-the-badge&logo=vercel&logoColor=white)](https://retrivis-ai-client.vercel.app)
   [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:srjawahar1999@gmail.com)
 
@@ -23,7 +23,7 @@ My data analytics background isn't baggage — it's what makes my AI architectur
 - ⚡ Fun fact: I debugged a LangGraph state management bug for 20 hours straight. Worth it.
 
 
-💬 **[Chat with my AI Portfolio](https://your-portfolio-url.vercel.app)** — Ask it for more information about me.
+💬 **[Chat with my AI Portfolio](https://www.jawahar.dev/)** — Ask it for more information about me.
 
 ---
 
@@ -117,7 +117,7 @@ I'm immediately available and actively looking for AI Engineer / RAG Engineer ro
 &nbsp;
 [![Email](https://img.shields.io/badge/Email_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:srjawahar1999@gmail.com)
 &nbsp;
-[![Portfolio](https://img.shields.io/badge/Chat_With_My_AI-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://your-portfolio-url.vercel.app)
+[![Portfolio](https://img.shields.io/badge/Chat_With_My_AI-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://www.jawahar.dev/)
 
 </div>
 
