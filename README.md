@@ -4,7 +4,7 @@
 <p>Bengaluru, India · Open to work Worldwide & Remote</p>
 
   [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jawaharsr)
-  [![Portfolio](https://img.shields.io/badge/AI_Portfolio_·_jawahar.dev-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://www.jawahar.dev/)
+  [![Portfolio](https://img.shields.io/badge/AI_Portfolio-jawahar.dev-2ea44f?style=for-the-badge&logo=vercel)](https://www.jawahar.dev/)
   [![Retrivis.AI](https://img.shields.io/badge/Retrivis.AI-Live-00C896?style=for-the-badge&logo=vercel&logoColor=white)](https://retrivis-ai-client.vercel.app)
   [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:srjawahar1999@gmail.com)
 
